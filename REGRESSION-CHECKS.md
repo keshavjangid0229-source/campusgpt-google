@@ -7,3 +7,7 @@ Compare a lookup for semester four with one for 4-sem using the same syllabus co
 ## Syllabus retrieval follows the requested semester
 
 Load material for two semesters and request one by number. Check that the retrieved material belongs to that semester. [Original change](https://github.com/keshavjangid0229-source/campusgpt-google/commit/c0eaaf0a319911fc9b57ea2fb2c52bec70e41bdb)
+
+## Scanned syllabus PDFs can be read
+
+In an OCR-enabled deployment, ingest an image-only syllabus page with a distinctive course name and search for that name. [Original change](https://github.com/keshavjangid0229-source/campusgpt-google/commit/51a4c946188c6adb25fd82df220fec2f8b0a7096)
