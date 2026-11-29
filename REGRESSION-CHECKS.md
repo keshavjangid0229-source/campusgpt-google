@@ -11,3 +11,7 @@ Load material for two semesters and request one by number. Check that the retrie
 ## Scanned syllabus PDFs can be read
 
 In an OCR-enabled deployment, ingest an image-only syllabus page with a distinctive course name and search for that name. [Original change](https://github.com/keshavjangid0229-source/campusgpt-google/commit/51a4c946188c6adb25fd82df220fec2f8b0a7096)
+
+## Guest chat restores the last conversation
+
+Start a guest conversation, reload the same browser and confirm that the most recent conversation is available. [Original change](https://github.com/keshavjangid0229-source/campusgpt-google/commit/edf9dc57163fad3bfdc2ab947db61c3f9ecc9ca7)
