@@ -15,3 +15,7 @@ In an OCR-enabled deployment, ingest an image-only syllabus page with a distinct
 ## Guest chat restores the last conversation
 
 Start a guest conversation, reload the same browser and confirm that the most recent conversation is available. [Original change](https://github.com/keshavjangid0229-source/campusgpt-google/commit/edf9dc57163fad3bfdc2ab947db61c3f9ecc9ca7)
+
+## Chat input stays separate from administrative permissions
+
+Review the chat handler and its model call together. Confirm that the administrative flag comes from the server-side permission decision. [Original change](https://github.com/keshavjangid0229-source/campusgpt-google/commit/9c956ee0d8d130de451101f99fe1b04e1f3bfe31)
